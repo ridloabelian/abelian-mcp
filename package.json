@@ -1,0 +1,27 @@
+{
+  "name": "abelian-mcp",
+  "version": "0.1.0",
+  "description": "Zero-dependency Model Context Protocol (MCP) server for the Abelian Post-Quantum Layer 1 blockchain (abec) and QDay EVM Layer 2.",
+  "type": "module",
+  "bin": {
+    "abelian-mcp": "./index.mjs"
+  },
+  "scripts": {
+    "start": "node index.mjs",
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "abelian",
+    "pqabelian",
+    "qday",
+    "post-quantum",
+    "blockchain",
+    "mcp",
+    "model-context-protocol"
+  ],
+  "author": "Ridlo Abelian <ridloabelian@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
